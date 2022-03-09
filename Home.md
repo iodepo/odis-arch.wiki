@@ -3,3 +3,5 @@
 This wiki will allow users to record pages such as meetings, status reports, etc. for use within the Ocean InfoHub (OIH)'s Ocean Data and Information System (ODIS) architecture.
 
 ## OIH Partner Meetings
+
+* [MASPAWIO OIH Meeting 2022-03-17](MASPAWIO-OIH-Meeting-2022-03-17)
