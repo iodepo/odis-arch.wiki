@@ -19,4 +19,7 @@
 
 # Log
 
+* Action Items
+
+* Attendance: James Mbugua (CORDIO), Abigail Mwalimu (CORDIO), Doug Fils (OIH), Jeff McKenna (OIH)
 * 
