@@ -40,6 +40,7 @@
   * James to provide an updated *data/maspawio.csw* file for all layer services
   * Jeff to generate standalone Python script for James to run locally to generate RDF file
   * James to provide Jeff his preferred Python version (3.9 etc)
+  * James mentions that Abigail and he will be attending meeting at the Regional Centre For Mapping Of Resources For Development (RCMRD) in Nairobi
 * Next meeting
   * all agreed to have bi-weekly meetings
   * all agreed to keep same timeslot
