@@ -21,12 +21,11 @@
 
 * Action Items
 
-
-| Task          | Name          |        
-| ------------- |-------------- |
-| col 3 is      | right-aligned |
-| col 2 is      | centered      |
-| zebra stripes | are neat      |
+  | Task          | Assigned to   |        
+  | ------------- |-------------- |
+  | col 3 is      | right-aligned |
+  | col 2 is      | centered      |
+  | zebra stripes | are neat      |
 
 * Attendance: James Mbugua (CORDIO), Abigail Mwalimu (CORDIO), Doug Fils (OIH), Jeff McKenna (OIH)
 * 
