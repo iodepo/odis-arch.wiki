@@ -15,7 +15,7 @@
 * update on ODIS-MASPAWIO connection
   * HTTPS issue
   * OIH/MASPAWIO connection: https://github.com/iodepo/odis-arch/blob/master/book/tooling/notebooks/Exploration/maspawio.ipynb
-* goals for next meeting
+* actions for next meeting
 
 # Log
 
