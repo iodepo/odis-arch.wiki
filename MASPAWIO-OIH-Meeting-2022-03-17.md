@@ -19,9 +19,7 @@
 
 # Log
 
-* Action Items
-
-  | Task                                      | Assigned to   |        
+  | Action Item                               | Assigned to   |        
   | ----------------------------------------- |-------------- |
   | Create standalone Python script for James | Jeff          |
   | Update maspawio.csv with all layers       | James         |
