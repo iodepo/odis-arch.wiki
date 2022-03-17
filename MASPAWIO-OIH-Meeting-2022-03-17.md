@@ -21,11 +21,12 @@
 
 * Action Items
 
-  | Task          | Assigned to   |        
-  | ------------- |-------------- |
-  | col 3 is      | right-aligned |
-  | col 2 is      | centered      |
-  | zebra stripes | are neat      |
+  | Task                                      | Assigned to   |        
+  | ----------------------------------------- |-------------- |
+  | Create standalone Python script for James | Jeff          |
+  | Update maspawio.csv with all layers       | James         |
+  | Provide Python version to Jeff            | James         |
+  | Examine parsing JSON response             | Jeff          |
 
 * Attendance: James Mbugua (CORDIO), Abigail Mwalimu (CORDIO), Doug Fils (OIH), Jeff McKenna (OIH)
 * Agenda1: Introductions
@@ -37,7 +38,7 @@
    * James working with local partner to correct issue on server
    * Doug recommends leveraging Let's Encrypt
    * Jeff points to steps he just ran on another server to enable HTTPS: https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-20-04
-  * James to provide an updated *data/maspawio.csw* file for all layer services
+  * James to provide an updated *data/maspawio.csv* file for all layer services (likely through a Pull Request to the ODIS-Arch repository on GitHub)
   * Jeff to generate standalone Python script for James to run locally to generate RDF file
   * James to provide Jeff his preferred Python version (3.9 etc)
   * James mentions that Abigail and he will be attending meeting at the Regional Centre For Mapping Of Resources For Development (RCMRD) in Nairobi
