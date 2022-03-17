@@ -11,7 +11,10 @@
 
 # Meeting Agenda
 
+* introductions
 * update on ODIS-MASPAWIO connection
+  * HTTPS issue
+* goals for next meeting
 
 # Log
 
