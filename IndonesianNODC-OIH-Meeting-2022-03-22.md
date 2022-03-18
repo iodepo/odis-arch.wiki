@@ -14,6 +14,7 @@
 
 * Agenda1: introductions
 * Agenda2: short background on ODIS-Arch
+  * architecture description/purpose: https://book.oceaninfohub.org/
 * Agenda3: potential steps for connecting Ina-NODC GeoNode instance with ODIS
 * Agenda4: actions for next meeting
 * Agenda5: schedule next meeting
