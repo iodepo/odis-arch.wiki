@@ -16,6 +16,11 @@
 # Meeting Agenda
 
 * Agenda1: introductions
+* Agenda2: review notes from initial meeting on 2022-03-09
+  * Ocean InfoHub documentation: https://book.oceaninfohub.org/
+  * Another resource we have is on the Ocean Teacher Global Academy - walk-throughs of our documentation as well as video resources: https://classroom.oceanteacher.org/course/view.php?id=722
+  * GitHub: https://github.com/iodepo/odis-arch
+  * please join the Slack `region-indonesia` channel for discussions
 * Agenda2: short background on ODIS-Architecture
   * architecture description/purpose: https://book.oceaninfohub.org/
 * Agenda3: potential steps for connecting Ina-NODC GeoNode instance with ODIS
