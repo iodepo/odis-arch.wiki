@@ -4,7 +4,10 @@
 
 # Meeting Location
 
-* Zoom meeting (room link to be shared later)
+* Zoom meeting:
+  * https://us06web.zoom.us/j/88606444376?pwd=czNtZlB0M2F3ZTBTazJaYlJWcVhiQT09
+  * Meeting ID: 886 0644 4376
+  * Passcode: 074471
 * backup method: Jitsi meeting (audio or optional video)
   * connect directly in your browser: https://meet.jit.si/OceanInfoHub
   * or use the "Jitsi Meet" app on Android or Apple
