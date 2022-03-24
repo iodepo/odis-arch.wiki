@@ -42,6 +42,7 @@
   * POGO already aware of ODIS thematic patterns
   * Oceanscape is based on WordPress
   * discussed cool network view (https://oceanscape.org/organisation-network/)
+    * sophie explained that it uses a WP plugin: AmCharts https://www.amcharts.com/
   * contains projects and research vessel database
   * original developer can still be reached, for specific tasks or question
 * Agenda4: potential steps for connecting Oceanscape with ODIS
