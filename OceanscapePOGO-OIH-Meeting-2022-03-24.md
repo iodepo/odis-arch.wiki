@@ -15,7 +15,9 @@
 
 * Agenda1: introductions
 * Agenda2: background on ODIS
+  * https://book.oceaninfohub.org/
 * Agenda3: background on Oceanscape
+  * https://oceanscape.org/about/
 * Agenda4: potential steps for connecting Oceanscape with ODIS
 * Agenda5: schedule next meeting
 
