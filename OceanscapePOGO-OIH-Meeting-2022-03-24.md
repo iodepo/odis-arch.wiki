@@ -27,7 +27,7 @@
   | -------------------------------------------------- |--------------- |
   | Research if there is a WP plugin for JSON/JSON-LD  |    Jeff        |
   | Send a few intro tech questions to team for review |    Jeff        |
-  | Send these questions to Jonathan (original dev)    |    Sophie/Jeff |
+  | Send these questions to Jonathan (original dev)    |    Sophie      |
   | Setup next Zoom meeting                            |    Sophie      |
 
 
