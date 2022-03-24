@@ -42,6 +42,7 @@
 * Agenda3: potential steps for connecting Ina-NODC GeoNode instance with ODIS
   * jeff mentioned that the GeoNode endpoint was currently down (https://geonode.nodc.id/)
   * marina explained that a partner is working on the transfer/connection for GeoNode service
+  * doug asked if other page is the same endpoint: https://nodc.id/search?
   * doug outlined 2 options to connect InaNODC catalogue into ODIS network
    * 1. BRIN team could add JSON-LD tag to page (possibly inside `<script>` tag)
    * 2. OIH tech team could parse the existing GeoNode JSON response (but Option1 is preferred way)
