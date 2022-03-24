@@ -23,12 +23,10 @@
 
 # Log
 
-  | Action Item                               | Assigned to   |        
-  | ----------------------------------------- |-------------- |
-  |                                           |               |
-  |                                           |               |
-  |                                           |               |
-  |                                           |               |
+  | Action Item                                        | Assigned to   |        
+  | -------------------------------------------------- |-------------- |
+  | Send a few intro tech questions to team for review |    Jeff       |
+  | Send these questions to Jonathan (original dev)    |    Jeff       |
 
 * Attendance: 
 * 
