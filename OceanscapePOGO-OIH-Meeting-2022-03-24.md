@@ -45,6 +45,7 @@
     * sophie explained that it uses a WP plugin: AmCharts https://www.amcharts.com/
   * contains projects and research vessel database
   * original developer can still be reached, for specific tasks or question
+  * jeff is admin of WP sites, will examine options...
 * Agenda4: potential steps for connecting Oceanscape with ODIS
   * jeff explained one scenario for how OIH tech team could harvest the Oceanscape entries, into the ODIS graph
   * sophie gave jeff a look at the backend WordPress view
