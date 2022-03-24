@@ -23,12 +23,12 @@
 
 # Action Items
 
-  | Action Item                                        | Assigned to   |        
-  | -------------------------------------------------- |-------------- |
-  | Research if there is a WP plugin for JSON/JSON-LD  |    Jeff       |
-  | Send a few intro tech questions to team for review |    Jeff       |
-  | Send these questions to Jonathan (original dev)    |    Jeff       |
-  | Setup next Zoom meeting                            |    Sophie     |
+  | Action Item                                        | Assigned to    |        
+  | -------------------------------------------------- |--------------- |
+  | Research if there is a WP plugin for JSON/JSON-LD  |    Jeff        |
+  | Send a few intro tech questions to team for review |    Jeff        |
+  | Send these questions to Jonathan (original dev)    |    Sophie/Jeff |
+  | Setup next Zoom meeting                            |    Sophie      |
 
 
 # Log
