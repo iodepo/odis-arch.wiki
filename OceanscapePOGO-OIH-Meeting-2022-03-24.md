@@ -29,5 +29,24 @@
   | Send these questions to Jonathan (original dev)    |    Jeff       |
   | Setup next Zoom meeting                            |    Sophie     |
 
-* Attendance: 
-* 
+* Attendance: Sophie (POGO), Jeff (OIH)
+* Agenda1: introductions
+* Agenda2: background on ODIS
+  * discussed possible ways to connect into ODIS-Arch
+* Agenda3: background on Oceanscape
+  * POGO is one of the original supporters of OIH
+  * POGO already aware of ODIS thematic patterns
+  * Oceanscape is based on WordPress
+  * discussed cool network view (https://oceanscape.org/organisation-network/)
+  * contains projects and research vessel database
+  * original developer can still be reached, for specific tasks or question
+* Agenda4: potential steps for connecting Oceanscape with ODIS
+  * jeff explained one scenario for how OIH tech team could harvest the Oceanscape entries, into the ODIS graph
+  * sophie gave jeff a look at the backend WordPress view
+    * ~120 entries
+    * includes a "geographical scope" (region) parameter for each entry
+    * allows user to specify which exact country the entry applies to
+    * includes funding source and amount
+* Agenda5: schedule next meeting
+  * every 2 weeks at same time
+  * next meeting: 7 March    
