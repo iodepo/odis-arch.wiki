@@ -27,12 +27,11 @@
 
 # Action Items
 
-  | Action Item                               | Assigned to   |        
-  | ----------------------------------------- |-------------- |
-  |                                           |               |
-  |                                           |               |
-  |                                           |               |
-  |                                           |               |
+  | Action Item                                   | Assigned to   |        
+  | --------------------------------------------- |-------------- |
+  | Provide example JSON-LD <script> tag          |   Jeff        |
+  | Review ODIS-Arch examples to-be-provided      |   Robby       |
+  | Examine GeoNode service downtime with partner |   Marina      |
 
 # Log
 
