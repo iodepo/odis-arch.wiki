@@ -21,13 +21,16 @@
 * Agenda4: potential steps for connecting Oceanscape with ODIS
 * Agenda5: schedule next meeting
 
-# Log
+# Action Items
 
   | Action Item                                        | Assigned to   |        
   | -------------------------------------------------- |-------------- |
   | Send a few intro tech questions to team for review |    Jeff       |
   | Send these questions to Jonathan (original dev)    |    Jeff       |
   | Setup next Zoom meeting                            |    Sophie     |
+
+
+# Log
 
 * Attendance: Sophie (POGO), Jeff (OIH)
 * Agenda1: introductions
