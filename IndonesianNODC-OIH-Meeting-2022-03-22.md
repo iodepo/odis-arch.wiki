@@ -34,5 +34,5 @@
   |                                           |               |
   |                                           |               |
 
-* Attendance: 
+* Attendance: Marina (BRIN), Robby (BRIN), Sumargana (BRIN), Doug (OIH), Jeff (OIH)
 * 
