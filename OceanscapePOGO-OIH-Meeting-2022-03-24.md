@@ -52,4 +52,4 @@
     * includes funding source and amount
 * Agenda5: schedule next meeting
   * every 2 weeks at same time
-  * next meeting: 7 March    
+  * next meeting: 7 April    
