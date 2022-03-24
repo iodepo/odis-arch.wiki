@@ -25,7 +25,7 @@
 * Agenda4: actions for next meeting
 * Agenda5: schedule next meeting
 
-# Log
+# Action Items
 
   | Action Item                               | Assigned to   |        
   | ----------------------------------------- |-------------- |
@@ -33,6 +33,8 @@
   |                                           |               |
   |                                           |               |
   |                                           |               |
+
+# Log
 
 * Attendance: Marina (BRIN), Robby (BRIN), Sumargana (BRIN), Doug (OIH), Jeff (OIH)
 * 
