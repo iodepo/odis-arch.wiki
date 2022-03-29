@@ -43,4 +43,4 @@
 * Next meeting
   * all agreed to have bi-weekly meetings
   * all agreed to keep same timeslot
-  * next meeting: 31 March @ 12:00 UTC
+  * next meeting: 30 March @ 12:00 UTC
