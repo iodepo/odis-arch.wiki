@@ -14,6 +14,7 @@
 * review action items from [last meeting](MASPAWIO-OIH-Meeting-2022-03-17)
 * review standalone parser scripts
 * actions for next meeting
+* set next meeting date
 
 # Log
 
