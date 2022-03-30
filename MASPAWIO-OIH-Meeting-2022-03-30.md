@@ -1,0 +1,25 @@
+# Meeting time
+* 2022-03-30 @ [12:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=30&hour=12&min=0&sec=0&msg=OIH+MASPAWIO+Meeting)
+* 30 minutes in length
+
+# Meeting Location
+
+* Jitsi meeting (audio or optional video)
+  * connect directly in your browser: https://meet.jit.si/OceanInfoHub
+  * or use the "Jitsi Meet" app on Android or Apple
+    * room name: OceanInfoHub
+
+# Meeting Agenda
+
+* review action items from last meeting
+* review standalone parser scripts
+* actions for next meeting
+
+# Log
+
+  | Action Item                               | Assigned to   |        
+  | ----------------------------------------- |-------------- |
+
+
+* Attendance: 
+* 
