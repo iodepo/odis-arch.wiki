@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-03-30 @ [12:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=30&hour=12&min=0&sec=0&msg=OIH+MASPAWIO+Meeting)
+* 2022-04-06 @ [12:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=06&hour=12&min=0&sec=0&msg=OIH+MASPAWIO+Meeting)
 * 30 minutes in length
 
 # Meeting Location
