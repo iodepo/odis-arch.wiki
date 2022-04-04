@@ -1,3 +1,5 @@
+# Example JSON-LD inside <script> tag
+
 ```
 <script type="application/ld+json">
   {
@@ -24,3 +26,5 @@
   }
 </script>
 ```
+# Notes
+- @id and "url" should point to the front-end page for that dataset (such as http://maspawio.net/layers/geonode%3Agazi_fishing_intensity )
