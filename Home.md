@@ -13,3 +13,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 * [Oceanscape POGO OIH Meeting 2022-03-24](OceanscapePOGO-OIH-Meeting-2022-03-24)
 * [Indonesian NODC OIH Meeting 2022-03-22](IndonesianNODC-OIH-Meeting-2022-03-22)
 * [MASPAWIO OIH Meeting 2022-03-17](MASPAWIO-OIH-Meeting-2022-03-17)
+
+# Useful Tips
+
+* [Example JSON-LD Script tag](Example-JSON-LD-Script-tag)
