@@ -28,3 +28,8 @@
 ```
 # Notes
 - @id and "url" should point to the front-end page for that dataset (such as http://maspawio.net/layers/geonode%3Agazi_fishing_intensity )
+- use the schema.org validator to check your syntax: https://validator.schema.org/
+  - place into the "Code Snippet" tab and then click "Run Test"
+   
+![validator](https://user-images.githubusercontent.com/1611709/161621661-0e873345-9e34-4609-b224-4bc7304eeaba.png)
+
