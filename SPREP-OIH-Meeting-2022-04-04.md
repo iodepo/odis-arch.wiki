@@ -4,13 +4,11 @@
 
 # Meeting Location
 
-* Zoom meeting:
-  * https://us06web.zoom.us/j/88606444376?pwd=czNtZlB0M2F3ZTBTazJaYlJWcVhiQT09
-  * Meeting ID: 886 0644 4376
-  * Passcode: 074471
+* Microsoft Teams meeting:
+  * https://teams.microsoft.com/l/meetup-join/19%3ameeting_Y2I5YmM1MTItZWUwMS00ZDQ4LWI1ZTgtNDViNWZiMDFkYjQ3%40thread.v2/0?context=%7b%22Tid%22%3a%22f721524d-ea60-4048-bc46-757d4b5f9fe8%22%2c%22Oid%22%3a%227d5ab595-def1-4b8f-a617-837677faac05%22%7d
 * backup method: Jitsi meeting (audio or optional video)
   * connect directly in your browser: https://meet.jit.si/OceanInfoHub
-  * or use the "Jitsi Meet" app on Android or Apple
+  * or use the "Jitsi Meet" app on Android or iOS
     * room name: OceanInfoHub
 
 # Meeting Agenda
