@@ -12,7 +12,7 @@
 # Meeting Agenda
 
 * Agenda1: introductions
-* Agenda2: review previous meeting minutes: [[IndonesianNODC-OIH-Meeting-2022-03-22]]
+* Agenda2: review previous [meeting minutes](IndonesianNODC-OIH-Meeting-2022-03-22)
 * Agenda3: next steps for connecting Ina-NODC GeoNode instance with ODIS
 * Agenda4: actions for next meeting
 * Agenda5: schedule next meeting
