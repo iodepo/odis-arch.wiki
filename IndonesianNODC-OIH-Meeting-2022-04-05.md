@@ -24,5 +24,5 @@
 
 # Log
 
-* Attendance: 
+* Attendance: Marina (BRIN), Robby (BRIN), Sumargana (BRIN), Augustan (BRIN), Yudi (BRIN), Swas (BRIN), Doug (BRIN), Jeff (BRIN)
 * 
