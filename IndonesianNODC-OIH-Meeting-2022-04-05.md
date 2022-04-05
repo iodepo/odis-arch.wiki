@@ -25,9 +25,10 @@
 # Log
 
 * Attendance: Marina (BRIN), Robby (BRIN), Sumargana (BRIN), Augustan (BRIN), Yudi (BRIN), Swas (BRIN), Doug (BRIN), Jeff (BRIN)
-* Jeff explained the ODIS-Architecture process where the ODIS graph looks for JSON-LD links exposed through Ina-NODC's sitemap file
-  and that the JSON-LD files or one master RDF document for the catalogue, can be used from the sitemap
-* Robby asked if each GeoNode layer page must be edited to include a script tag for the JSON-LD file
-* Jeff explained that a workaround exists, where we can harvest the records through the OGC:CSW endpoint, and then the BRIN team can add the urls to each JSON-LD file in the sitemap
-* Robby asked if the sitemap must be edited for each domain and subdomain ( https://nodc.id & https://geonode.nodc.id/ )
+* Agenda3: next steps for connecting Ina-NODC GeoNode instance with ODIS:
+  * Jeff explained the ODIS-Architecture process where the ODIS graph looks for JSON-LD links exposed through Ina-NODC's sitemap file
+    and that the JSON-LD files or one master RDF document for the catalogue, can be used from the sitemap
+  * Robby asked if each GeoNode layer page must be edited to include a script tag for the JSON-LD file
+  * Jeff explained that a workaround exists, where we can harvest the records through the OGC:CSW endpoint, and then the BRIN team can add   the urls to each JSON-LD file in the sitemap
+  * Robby asked if the sitemap must be edited for each domain and subdomain ( https://nodc.id & https://geonode.nodc.id/ )
   * Jeff to research that and report back to group
