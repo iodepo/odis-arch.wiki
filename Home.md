@@ -17,3 +17,4 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 # Useful Tips
 
 * [Example JSON-LD Script tag](Example-JSON-LD-Script-tag)
+* [Generate sitemap.xml for JSON-LD](Generate-sitemap.xml-for-JSON-LD)
