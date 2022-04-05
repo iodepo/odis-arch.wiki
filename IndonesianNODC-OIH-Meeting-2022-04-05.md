@@ -19,8 +19,10 @@
 
 # Action Items
 
-  | Action Item                                   | Assigned to   |        
-  | --------------------------------------------- |-------------- |
+  | Action Item                                                  | Assigned to   |        
+  | ------------------------------------------------------------ |-------------- |
+  | provide working CSW harvest script for GeoNode/CSW endpoint  | Jeff          |
+  | examine which sitemap must contain the JSON-LD files         | Jeff          |
 
 # Log
 
