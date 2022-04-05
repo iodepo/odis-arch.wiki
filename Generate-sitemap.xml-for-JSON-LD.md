@@ -15,6 +15,6 @@
        </urlset>
      ```
    - for example, here is a generated sitemap.xml for the MASPAWIO JSON-LD files: [sitemap.xml](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/book/tooling/notebooks/Exploration/data-maspawio/sitemap.xml)
-   - to generate the sitemap links yourself, use the existing script: [generate_sitemap.php](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/book/tooling/notebooks/Exploration/generate_sitemap.php)
+   - to generate the sitemap links yourself, you can use the existing script: [generate_sitemap.php](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/book/tooling/notebooks/Exploration/generate_sitemap.php)
    - Google's help page for building sitemaps: https://developers.google.com/search/docs/advanced/sitemaps/build-sitemap
 3. 
