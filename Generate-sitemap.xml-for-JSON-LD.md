@@ -1,5 +1,5 @@
 1. Place all generated JSON-LD files in a directory on your visible server
-   - for example, name the directory "json" and place all of the .json files there (for MASPAWIO, you can grab the JSON-LD files from [here](https://github.com/iodepo/odis-arch/tree/schema-dev-jm/book/tooling/notebooks/Exploration/data-maspawio)
+   - for example, name the directory "json" and place all of the .json files there (for MASPAWIO, you can grab the JSON-LD files from [here](https://github.com/iodepo/odis-arch/tree/schema-dev-jm/book/tooling/notebooks/Exploration/data-maspawio))
 2. Add a link to each of those JSON-LD files in your sitemap.xml
    - the sitemap should appear something like:
      ```
