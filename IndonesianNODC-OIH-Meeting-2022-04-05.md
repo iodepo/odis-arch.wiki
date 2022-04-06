@@ -36,3 +36,5 @@
   * Robby asked if the sitemap must be edited for each domain and subdomain ( https://nodc.id & https://geonode.nodc.id/ )
   * Jeff to research that and report back to group
   * Jeff to provide working script to harvest the GeoNode endpoint & generate the JSON-LD files, and report to group
+* Agenda5: schedule next meeting
+  * 18 April @9am Jakarta
