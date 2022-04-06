@@ -22,7 +22,7 @@
   | Action Item                                                                                            | Assigned to   |        
   | ------------------------------------------------------------------------------------------------------ |-------------- |
   | provide working CSW harvest script for GeoNode/CSW endpoint                                            | Jeff          |
-  | Verify that required metadata are set for each record/dataset (title, description/abstract, keywords)  | Jeff          |
+  | Verify that required metadata are set for each record/dataset (title, description/abstract, keywords)  | BRIN team     |
   | examine which sitemap must contain the JSON-LD files                                                   | Jeff          |
 
 # Log
