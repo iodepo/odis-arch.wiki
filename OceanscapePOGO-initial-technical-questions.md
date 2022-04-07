@@ -1,5 +1,3 @@
-# OceanscapePOGO initial technical questions
-
 # Background
 
 The UN/UNESCO program [Ocean InfoHub](https://oceaninfohub.org/)(OIH) is developing a network called [ODIS](https://github.com/iodepo/odis-arch) (Ocean Data Information System) where national ocean data centres from around the world can expose their data catalogues, as a node inside ODIS, and allow their data catalogue to be discoverable.  POGO and OIH have begun talks to bring the OceanScape catalogue into the ODIS network.
@@ -8,6 +6,7 @@ The UN/UNESCO program [Ocean InfoHub](https://oceaninfohub.org/)(OIH) is develop
 
 - leverages the schema.org methods (so that Google Dataset Search can also then find the catalogues, as well as ODIS)
 - partners expose their data catalogue through their sitemap (that contains links to JSON-LD files) 
+  - example JSON-LD files for another partner: [here](https://github.com/iodepo/odis-arch/tree/schema-dev-jm/book/tooling/notebooks/Exploration/data-ina-nodc)
 
 # Initial meeting minutes
 
