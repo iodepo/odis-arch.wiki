@@ -6,7 +6,7 @@ The UN/UNESCO program [Ocean InfoHub](https://oceaninfohub.org/)(OIH) is develop
 
 - leverages the schema.org methods (so that Google Dataset Search can also then find the catalogues, as well as ODIS)
 - partners expose their data catalogue through their sitemap (that contains links to JSON-LD files) 
-  - example JSON-LD files for another partner: [here](https://github.com/iodepo/odis-arch/tree/schema-dev-jm/book/tooling/notebooks/Exploration/data-ina-nodc)
+  - example JSON-LD files (and sitemap.xml) for another partner: [here](https://github.com/iodepo/odis-arch/tree/schema-dev-jm/book/tooling/notebooks/Exploration/data-ina-nodc)
 
 # Initial meeting minutes
 
