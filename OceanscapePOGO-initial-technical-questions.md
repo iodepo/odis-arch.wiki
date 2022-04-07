@@ -10,7 +10,7 @@ The UN/UNESCO program [Ocean InfoHub](https://oceaninfohub.org/)(OIH) is develop
 
 # Initial meeting minutes
 
-You might find the initial discussion minutes helpful (discussion between Sophie (POGO), Jeff (OIH))
+You might find the initial discussion minutes helpful (discussion between Sophie (POGO), Jeff (OIH)):
 
 - [[OceanscapePOGO-OIH-Meeting-2022-03-24]]
 
