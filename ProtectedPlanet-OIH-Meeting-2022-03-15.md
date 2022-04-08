@@ -32,8 +32,8 @@
 
 * Attendance: Sara (UNEP-WCMC), Ali (UNEP-WCMC), Pier-Luigi (OIH), Doug (OIH), Jeff (OIH)
 * Sara: 3 dbs (each has unique ids)
-* Ali:  can link to WKT or GeoJSON
-* PL: spatial pattern subset for protected areas
+* PL:  can link to WKT or GeoJSON
+* PL: could have spatial pattern subset for protected areas
 * Ali: wonders if some data cannot be web-accessible
 * Sara: data should not be downloadable
 * Sara: services are undergoing refactoring
