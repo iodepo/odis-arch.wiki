@@ -1,0 +1,34 @@
+# Meeting time
+* 2022-03-15 @ [15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=15&hour=15&min=0&sec=0&msg=OIH+Oceanscape+Meeting)
+* 30 minutes in length
+
+# Meeting Location
+
+* Zoom meeting:
+  * https://us06web.zoom.us/j/87530875141?pwd=M21Yc1JOaVJzM3hicDdDVlUzQVBiZz09
+* backup method: Jitsi meeting (audio or optional video)
+  * connect directly in your browser: https://meet.jit.si/OceanInfoHub
+  * or use the "Jitsi Meet" app on Android or Apple
+    * room name: OceanInfoHub
+
+# Meeting Agenda
+
+* Agenda1: introductions
+* Agenda2: background on ODIS
+  * https://book.oceaninfohub.org/
+* Agenda3: background on ProtectedPlanet
+  * https://www.protectedplanet.net
+* Agenda4: potential steps for connecting ProtectedPlanet with ODIS
+* Agenda5: schedule next meeting
+
+# Action Items
+
+  | Action Item                                        | Assigned to    |        
+  | -------------------------------------------------- |--------------- |
+
+
+
+# Log
+
+* Attendance: 
+*
