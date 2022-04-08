@@ -30,5 +30,13 @@
 
 # Log
 
-* Attendance: 
-*
+* Attendance: Sara (UNEP-WCMC), Ali (UNEP-WCMC), Pier-Luigi (OIH), Doug (OIH), Jeff (OIH)
+* Sara: 3 dbs (each has unique ids)
+* Ali:  can link to WKT or GeoJSON
+- PL: spatial pattern subset for protected areas
+* Ali: wonders if some data cannot be web-accessible
+* Sara: data should not be downloadable
+* Sara: services are undergoing refactoring
+* PL: next step: share a few records, let us know if patterns/parameters are missing
+* PL: @Doug/Jeff - let's create an issue for the MPA sub-specification and also one for figuring out how to interlink pattern-based records
+* timeframe for next meeting: a few weeks or month maximum, before we check-in again
