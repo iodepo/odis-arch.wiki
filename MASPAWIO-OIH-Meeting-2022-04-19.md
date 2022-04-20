@@ -32,5 +32,5 @@
   * James: how does the process handle private layers?
     * for example, notice the no 'download data' button for the ["Fishing intensity Kipini" layer](http://maspawio.net/layers/geonode%3Akipini_fishing_intensity)
   * Jeff: unknown at the moment how private layers are handled, must investigate
-* Jeff: please try to run the process locally and report errors or feedback/enhancements
+* Jeff: request for CORDIO team to try to run the process locally and report errors or feedback/enhancements
 * PL: should use GitHub to track action items etc.
