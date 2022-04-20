@@ -16,13 +16,14 @@
 * actions for next meeting
 * set next meeting date
 
-# Log
+# Action Items
 
   | Action Item                               | Assigned to   |        
   | ----------------------------------------- |-------------- |
   | Investigate how to handle private layers  |Jeff           |
   | Test the Python process locally           |CORDIO team    |
 
+# Log
 
 * Attendance: James (CORDIO), Abigail (CORDIO), Pier Luigi (OIH), Jeff (OIH)
 * reviewed list of catalogue layers provided by James/Abigail in [CSV format](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/data/MASPAWIO_Layers_OIH.xlsx)
