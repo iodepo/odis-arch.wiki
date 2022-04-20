@@ -20,6 +20,8 @@
 
   | Action Item                               | Assigned to   |        
   | ----------------------------------------- |-------------- |
+  | Investigate how to handle private layers  |Jeff           |
+  | Test the Python process locally           |CORDIO team    |
 
 
 * Attendance: James (CORDIO), Abigail (CORDIO), Pier Luigi (OIH), Jeff (OIH)
