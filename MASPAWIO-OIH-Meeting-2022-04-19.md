@@ -27,6 +27,8 @@
   * James: it is manually generated
 * reviewed the standalone process to generate JSON-LD from all catalogue layers ([Python script](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/maspawio-harvest.py))
   * reviewed the [JSON-LD output](https://github.com/iodepo/odis-arch/tree/schema-dev-jm/code/notebooks/Exploration/data-maspawio)
+  * reviewed the generated [sitemap.xml](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/data-maspawio/sitemap.xml)
+  * review the process to [submit the sitemap to Google](https://github.com/iodepo/odis-arch/wiki/Generate-sitemap.xml-for-JSON-LD)
   * James: how does the process handle private layers?
     * for example, notice the no 'download data' button for the ["Fishing intensity Kipini" layer](http://maspawio.net/layers/geonode%3Akipini_fishing_intensity)
   * Jeff: unknown at the moment how private layers are handled, must investigate
