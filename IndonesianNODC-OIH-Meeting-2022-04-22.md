@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-04-22 @ [02:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=22&hour=2&min=0&sec=0&msg=OIH+IndonesianNODC+Meeting)
+* 2022-04-22 @ [02:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=22&hour=2&min=0&sec=0&msg=OIH+IndonesianNODC+Meeting)
 * 60 minutes in length
 
 # Meeting Location
