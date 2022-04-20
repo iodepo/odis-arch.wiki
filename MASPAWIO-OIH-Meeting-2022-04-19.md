@@ -25,4 +25,4 @@
 * Attendance: James (CORDIO), Abigail (CORDIO), Pier Luigi (OIH), Jeff (OIH)
 * reviewed list of catalogue layers provided by James/Abigail in [CSV format](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/data/MASPAWIO_Layers_OIH.xlsx)
   * James: it is manually generated
-* reviewed the standalone process to generate JSON-LD from all catalogue layers [Python script](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/maspawio-harvest.py)
+* reviewed the standalone process to generate JSON-LD from all catalogue layers ([Python script](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/maspawio-harvest.py))
