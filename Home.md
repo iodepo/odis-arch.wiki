@@ -6,6 +6,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 * [Indonesian NODC OIH Meeting 2022-04-22](IndonesianNODC-OIH-Meeting-2022-04-22)
 * [SPREP OIH Meeting 2022-04-22](SPREP-OIH-Meeting-2022-04-22)
+* [BENGUELACC OIH Meeting 2022-04-28](BENGUELACC-OIH-Meeting-2022-04-28)
 * [MASPAWIO OIH Meeting 2022-05-03](MASPAWIO-OIH-Meeting-2022-05-03)
 
 ## Past OIH Partner Meetings
