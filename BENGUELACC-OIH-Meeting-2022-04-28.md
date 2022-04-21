@@ -4,11 +4,9 @@
 
 # Meeting Location
 
-* Zoom meeting:
-  * https://us06web.zoom.us/j/87530875141?pwd=M21Yc1JOaVJzM3hicDdDVlUzQVBiZz09
-* backup method: Jitsi meeting (audio or optional video)
-  * connect directly in your browser: https://meet.jit.si/OceanInfoHub
-  * or use the "Jitsi Meet" app on Android or Apple
+* Jitsi meeting (audio or optional video)
+  * connect directly in your browser (no installation required) by clicking: https://meet.jit.si/OceanInfoHub
+  * or use the "Jitsi Meet" app on Android or iOS
     * room name: OceanInfoHub
 
 # Meeting Agenda
