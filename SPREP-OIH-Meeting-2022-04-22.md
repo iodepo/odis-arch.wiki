@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-04-22 @ [21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=22&hour=21&min=0&sec=0&msg=OIH+SPREP+Meeting)
+* 2022-04-21 @ [21:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=21&hour=21&min=0&sec=0&msg=OIH+SPREP+Meeting)
 * 60 minutes in length
 
 # Meeting Location
