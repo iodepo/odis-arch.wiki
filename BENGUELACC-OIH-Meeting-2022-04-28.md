@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-04-28 @ [15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=28&hour=15&min=0&sec=0&msg=OIH+Oceanscape+Meeting)
+* 2022-04-28 @ [12:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=28&hour=12&min=0&sec=0&msg=OIH+Oceanscape+Meeting)
 * 30 minutes in length
 
 # Meeting Location
