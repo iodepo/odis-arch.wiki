@@ -65,4 +65,10 @@
       * sample sitemap.xml of your layers: https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/data-benguelacc/sitemap.xml
       * there is also a script to generate that sitemap.xml file, in case you find it useful: https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/generate_sitemap.php
       * you would then submit that sitemap through your Google Search Console: https://search.google.com
-  
+  * Anja: 
+    * We went with GeoNode as a catalogue server, but is GeoNetwork better?  (we have a lot of time-series data etc, that is not necessarily geospatial)
+ * Jeff:
+    * stick with GeoNode (it takes time for some changes to trickle down, but JSON-LD is coming through pycsw likely)
+    * [note added later] : CKAN is a very popular all-around Open Source catalogue server, very popular in Canada at federal government level, but it is not necessarily geospatial-based / there are extensions for spatial : https://ckan.org/
+      * the Pacific region groups as part of ODIS leverage CKAN
+    * but honestly, your GeoNode system is great, switching would require a lot of effort
