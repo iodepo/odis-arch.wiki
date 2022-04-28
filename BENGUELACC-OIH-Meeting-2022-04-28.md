@@ -55,5 +55,14 @@
         * your layers will be shared through ODIS and discoverable & queryable by other nodes (ocean data centres) around the world
   * Zukile:
     * discoverability is important
-* potential steps for connecting BCC with ODIS
+* agenda: potential steps for connecting BCC with ODIS
+  * Jeff: 
+    * GeoNode does not yet automatically include JSON-LD for the layers
+    * a workaround is to generate the JSON-LD for each layer in your catalogue
+      * Python3 script: https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/benguelacc-harvest.py
+      * see sample JSON-LD output for your GeoNode layers: https://github.com/iodepo/odis-arch/tree/schema-dev-jm/code/notebooks/Exploration/data-benguelacc
+    * you would run that script, and then add each JSON-LD into your sitemap.xml file
+      * sample sitemap.xml of your layers: https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/data-benguelacc/sitemap.xml
+      * there is also a script to generate that sitemap.xml file, in case you find it useful: https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/generate_sitemap.php
+      * you would then submit that sitemap through your Google Search Console: https://search.google.com
   
