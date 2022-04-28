@@ -41,7 +41,8 @@
     * schema.org based
     * contains 6 main patterns
   * Doug:
-    * discussing the ODIS 3-step process the expose your catalogue layers through schema.org, index, and then discovery ![odis-archictecture](https://user-images.githubusercontent.com/1611709/165820830-4ea43ee0-b287-46e9-9811-0dc8950e8324.png)
+    * discussing the ODIS 3-step process the expose your catalogue layers through schema.org, index, and then discovery 
+      * ![odis-archictecture](https://user-images.githubusercontent.com/1611709/165820830-4ea43ee0-b287-46e9-9811-0dc8950e8324.png)
 
   * Zukile:
     * discoverability is important
