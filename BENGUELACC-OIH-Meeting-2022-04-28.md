@@ -21,9 +21,12 @@
 
 # Action Items
 
-  | Action Item                                        | Assigned to    |        
-  | -------------------------------------------------- |--------------- |
-
+  | Action Item                                         | Assigned to    |        
+  | --------------------------------------------------- |--------------- |
+  | Review ODIS thematic patterns & provide feedback    | BCC team       |
+  | Possibly run the Python JSON-LD process locally     | BCC team       |
+  | Adapt thematic patterns (or create new) accordingly | Jeff & Doug    |
+  | Adapt Python JSON-LD process to BCC feedback        | Jeff           |
 
 
 # Log
