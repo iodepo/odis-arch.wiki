@@ -28,4 +28,4 @@
 
 # Log
 
-* Attendance: 
+* Attendance: Anja (BCC), Zukile (BCC), Mike (ODINAfrica), John (ODINAfrica), Pier-Luigi (OIH), Doug (OIH), Jeff (OIH)
