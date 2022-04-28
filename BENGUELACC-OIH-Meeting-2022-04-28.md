@@ -29,3 +29,22 @@
 # Log
 
 * Attendance: Anja (BCC), Zukile (BCC), Mike (ODINAfrica), John (ODINAfrica), Pier-Luigi (OIH), Doug (OIH), Jeff (OIH)
+* agenda: background
+  * Anja: admin who setup the GeoNode portal: https://geodata.benguelacc.org/
+  * Zukile:
+    * want system to accommodate many sectors
+    * want data to be useful
+    * some private data
+    * end-of-June publish the portal/system
+  * PL:
+    * OIH is a way to harvest
+    * schema.org based
+    * contains 6 main patterns
+  * Doug:
+    * discussing the ODIS 3-step process the expose your catalogue layers through schema.org, index, and then discovery
+     ![odis-archictecture](https://user-images.githubusercontent.com/1611709/165820830-4ea43ee0-b287-46e9-9811-0dc8950e8324.png)
+
+  * Zukile:
+    * discoverability is important
+* potential steps for connecting BCC with ODIS
+  
