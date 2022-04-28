@@ -67,7 +67,7 @@
       * you would then submit that sitemap through your Google Search Console: https://search.google.com
   * Anja: 
     * We went with GeoNode as a catalogue server, but is GeoNetwork better?  (we have a lot of time-series data etc, that is not necessarily geospatial)
- * Jeff:
+  * Jeff:
     * stick with GeoNode (it takes time for some changes to trickle down, but JSON-LD is coming through pycsw likely)
     * [note added later] : CKAN is a very popular all-around Open Source catalogue server, very popular in Canada at federal government level, but it is not necessarily geospatial-based / there are extensions for spatial : https://ckan.org/
       * the Pacific region groups as part of ODIS leverage CKAN : see https://pacificdata.org/
