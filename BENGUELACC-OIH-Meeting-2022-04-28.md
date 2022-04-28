@@ -49,7 +49,10 @@
   * Doug:
     * discussing the ODIS 3-step process the expose your catalogue layers through schema.org, index, and then discovery 
       * ![odis-archictecture](https://user-images.githubusercontent.com/1611709/165820830-4ea43ee0-b287-46e9-9811-0dc8950e8324.png)
-
+  * Jeff:
+      * exposing your catalogue layers through JSON-LD gives 2 big benefits:
+        * that record/dataset will be discoverable through the upcoming "Google Dataset Search" tool: https://datasetsearch.research.google.com/
+        * your layers will be shared through ODIS and discoverable & queryable by other nodes (ocean data centres) around the world
   * Zukile:
     * discoverability is important
 * potential steps for connecting BCC with ODIS
