@@ -31,7 +31,7 @@
 
 # Log
 
-* Attendance: Anja (BCC), Zukile (BCC), Mike (ODINAfrica), John (ODINAfrica), Pier-Luigi (OIH), Doug (OIH), Jeff (OIH)
+* Attendance: Anja (BCC), Zukile (BCC), Mika (ODINAfrica), John (ODINAfrica), Pier-Luigi (OIH), Doug (OIH), Jeff (OIH)
 * agenda: background
   * Anja: admin who setup the GeoNode portal: https://geodata.benguelacc.org/
   * Zukile:
