@@ -72,3 +72,11 @@
     * [note added later] : CKAN is a very popular all-around Open Source catalogue server, very popular in Canada at federal government level, but it is not necessarily geospatial-based / there are extensions for spatial : https://ckan.org/
       * the Pacific region groups as part of ODIS leverage CKAN : see https://pacificdata.org/
       * but honestly, your GeoNode system is great, switching would require a lot of effort (and the same 'we need JSON-LD native support' discussions are happening now in CKAN)
+  * Anja:
+    * we have a lot of species data, a lot of metadata....is there a template for metadata we can follow?
+  * PL:
+    * the templates are the 6 patterns I mentioned, examine those for your data & let us know if you require additional 'patterns'
+* schedule next meeting
+  * Zukile:
+    * May is a very busy month, we need time to get our house in order
+  * next meeting date set: 2 June
