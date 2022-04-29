@@ -12,8 +12,9 @@
 # Meeting Agenda
 
 * Agenda1: brief introductions
-* Agenda2: potential steps for connecting Oceanscape with ODIS
-* Agenda3: schedule next meeting
+* Agenda2: review action items from [last meeting](OceanscapePOGO-OIH-Meeting-2022-03-24)
+* Agenda3: potential steps for connecting Oceanscape with ODIS
+* Agenda4: schedule next meeting
 
 # Action Items
 
