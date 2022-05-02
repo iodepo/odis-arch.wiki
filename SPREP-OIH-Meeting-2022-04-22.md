@@ -24,6 +24,7 @@
   | Action Item                                   | Assigned to   |        
   | --------------------------------------------- |-------------- |
   | Create GitHub ticket to track progress        | Jeff          |
+  | Get JSON-LD status from CKAN contacts         | SPC team      |
   | Share working CKAN JSON-LD Python script      | Jeff          |
 
 # Log
