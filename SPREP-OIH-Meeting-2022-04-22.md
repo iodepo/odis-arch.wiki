@@ -27,4 +27,22 @@
 # Log
 
 * Attendance: Paul (PDH), Stan (PDH), Sioeli (SPC), Zulfi (SPC), Tavita (SPC)
-* 
+* paul:
+  * need benefits to the countries
+  * 2-way flow
+  * search and reverse harvest
+* Tavita: 
+  * ODIS captures wide range of resources
+* Jeff:
+  * you can get a subset of graph/triplestore (eg. Experts)
+* Zulfi:
+  * pull/push was one of the reasons to join ODIS
+  * then get access to ocean experts, vessels, documents
+* Paul: 
+  * we need to provide tools to help get decisions made
+  * sooner to pull things globally, the more support
+* Jeff:
+  * exposing your catalogue layers through JSON-LD gives 2 main benefits
+    * layers then become discoverable through Google Dataset Search https://datasetsearch.research.google.com/
+    * ODIS can discover your data & bring it into the ODIS graph and then expose your data to queries from various ocean datacentre partners around the world
+  * has Python harvest script to parse PDH's CKAN endpoint
