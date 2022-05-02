@@ -48,3 +48,7 @@
     * layers then become discoverable through Google Dataset Search https://datasetsearch.research.google.com/
     * ODIS can discover your data & bring it into the ODIS graph and then expose your data to queries from various ocean datacentre partners around the world
   * has Python harvest script to parse PDH's CKAN endpoint
+* Sioeli:
+  * will contact the CKAN dev team contacts to inquire about JSON-LD status
+* next meeting
+  * hold off on next meeting until getting feedback through GitHub tickets
