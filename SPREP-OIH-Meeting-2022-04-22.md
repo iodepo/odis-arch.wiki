@@ -23,6 +23,8 @@
 
   | Action Item                                   | Assigned to   |        
   | --------------------------------------------- |-------------- |
+  | Create GitHub ticket to track progress        | Jeff          |
+  | Share working CKAN JSON-LD Python script      | Jeff          |
 
 # Log
 
