@@ -26,5 +26,5 @@
 
 # Log
 
-* Attendance: 
+* Attendance: Paul (PDH), Stan (PDH), Sioeli (SPC), Zulfi (SPC), Tavita (SPC)
 * 
