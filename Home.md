@@ -5,11 +5,11 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 ## Upcoming OIH Partner Meetings
 
 * [MASPAWIO OIH Meeting 2022-05-17](MASPAWIO-OIH-Meeting-2022-05-17)
-* [Oceanscape POGO OIH Meeting 2022-05-04](OceanscapePOGO-OIH-Meeting-2022-05-04)
 * [Indonesian NODC OIH Meeting 2022-05-17](IndonesianNODC-OIH-Meeting-2022-05-17)
 
 ## Past OIH Partner Meetings
 
+* [Oceanscape POGO OIH Meeting 2022-05-04](OceanscapePOGO-OIH-Meeting-2022-05-04)
 * [MASPAWIO OIH Meeting 2022-05-03](MASPAWIO-OIH-Meeting-2022-05-03)
 * [BENGUELACC OIH Meeting 2022-04-28](BENGUELACC-OIH-Meeting-2022-04-28)
 * [SPREP OIH Meeting 2022-04-22](SPREP-OIH-Meeting-2022-04-22)
