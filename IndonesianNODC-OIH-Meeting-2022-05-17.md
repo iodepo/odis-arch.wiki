@@ -13,7 +13,7 @@
 
 * Agenda1: introductions
 * Agenda2: next steps for connecting Ina-NODC GeoNode catalogue with ODIS
-  * review generated JSON-LD and sitemap
+  * review status of JSON-LD and sitemap
 * Agenda3: actions for next meeting
 * Agenda4: schedule next meeting
 
