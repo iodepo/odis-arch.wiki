@@ -14,6 +14,7 @@
 * Agenda1: brief introductions
 * Agenda2: review action items from [last meeting](OceanscapePOGO-OIH-Meeting-2022-05-04)
 * Agenda3: potential steps for connecting Oceanscape with ODIS
+  * associated GitHub ticket for sitemap review: https://github.com/iodepo/odis-arch/issues/82
 * Agenda4: schedule next meeting
 
 # Action Items
