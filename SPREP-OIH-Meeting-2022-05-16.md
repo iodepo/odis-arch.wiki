@@ -14,7 +14,7 @@
 # Meeting Agenda
 
 * Agenda1: introductions
-* Agenda2: review minutes from [last meeting](SPREP-OIH-Meeting-2022-04-04)
+* Agenda2: review minutes from [last meeting](SPREP-OIH-Meeting-2022-04-22)
 * Agenda3: potential steps for connecting SPREP with ODIS network
 * Agenda4: actions for next meeting
 * Agenda5: schedule next meeting
