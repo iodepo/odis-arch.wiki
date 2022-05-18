@@ -25,4 +25,11 @@
 
 # Log
 
-* Attendance: 
+* Attendance: Marina (BRIN), Taufik (BRIN), Sumargana (BRIN), Yudi (BRIN), Doug (OIH), Jeff (OIH)
+* Agenda2: next steps for connecting Ina-NODC GeoNode catalogue with ODIS
+  * Jeff:
+    * this GeoNode catalogue instance does not automatically generate JSON-LD for its catalogue layers
+    * JSON-LD is required to expose the catalogue as a node in ODIS
+    * as a workaround, you can locally run this Python script to generate JSON-LD for all of your catalogue layers:
+      * Python script: https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py
+      * JSON-LD files generated from script: https://github.com/iodepo/odis-arch/tree/schema-dev-jm/code/notebooks/Exploration/data-ina-nodc
