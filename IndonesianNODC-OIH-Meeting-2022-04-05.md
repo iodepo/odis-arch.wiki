@@ -27,7 +27,7 @@
 
 # Log
 
-* Attendance: Marina (BRIN), Robby (BRIN), Sumargana (BRIN), Augustan (BRIN), Yudi (BRIN), Swas (BRIN), Doug (BRIN), Jeff (BRIN)
+* Attendance: Marina (BRIN), Robby (BRIN), Sumargana (BRIN), Augustan (BRIN), Yudi (BRIN), Swas (BRIN), Doug (OIH), Jeff (OIH)
 * Agenda3: next steps for connecting Ina-NODC GeoNode instance with ODIS:
   * Jeff explained the ODIS-Architecture process where the ODIS graph looks for JSON-LD links exposed through Ina-NODC's sitemap file
     and that the JSON-LD files or one master RDF document for the catalogue, can be used from the sitemap
