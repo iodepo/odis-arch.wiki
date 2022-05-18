@@ -22,7 +22,7 @@
   | Action Item                                                                                            | Assigned to   |        
   | ------------------------------------------------------------------------------------------------------ |-------------- |
   | run [Python script](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py) locally & provide feedback to OIH team on changes required                           | BRIN team     |
-
+  | examine why several important metadata (description, keywords) are missing in [JSON-LD](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/data-ina-nodc/ina-nodc-0dd80b4e-cb03-11eb-ba3b-0242ac1f0002.json)| BRIN team |
 
 
 # Log
