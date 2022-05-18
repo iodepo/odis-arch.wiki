@@ -40,3 +40,6 @@
   * Marina: notice that the `name` metadata is in Indonesian language
   * PL: there should be a language tag that we can use as part of schema.org
   * Doug: Note sure what the Indonesian code is, but examples of language encoding exist at https://book.oceaninfohub.org/thematics/languages/languages.html
+  * PL: excited to see the link between ODIS and the Indonesia NODC catalogue
+* Agenda: schedule next meeting
+  * 31 May @9am Jakarta
