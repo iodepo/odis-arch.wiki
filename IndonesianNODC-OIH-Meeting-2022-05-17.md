@@ -21,6 +21,8 @@
 
   | Action Item                                                                                            | Assigned to   |        
   | ------------------------------------------------------------------------------------------------------ |-------------- |
+  | run [Python script](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py) locally & provide feedback to OIH team on changes required                           | BRIN team     |
+
 
 
 # Log
