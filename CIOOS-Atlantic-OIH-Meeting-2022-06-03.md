@@ -6,7 +6,7 @@
 
 * Jitsi meeting (audio or optional video)
   * connect directly in your browser: https://meet.jit.si/OceanInfoHub
-  * or use the "Jitsi Meet" app on Android or Apple
+  * or use the "Jitsi Meet" app on Android or iOS
     * room name: OceanInfoHub
 
 # Meeting Agenda
