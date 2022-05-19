@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-06-03 @ [12:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=03&hour=12&min=0&sec=0&msg=OIH+Oceanscape+Meeting)
+* 2022-06-03 @ [13:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=03&hour=13&min=0&sec=0&msg=OIH+Oceanscape+Meeting)
 * 30 minutes in length
 
 # Meeting Location
