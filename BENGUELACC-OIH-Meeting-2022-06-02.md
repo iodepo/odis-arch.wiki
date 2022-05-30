@@ -12,7 +12,7 @@
 # Meeting Agenda
 
 * Agenda1: introductions
-* Agenda2: review last meeting minutes
+* Agenda2: review last [meeting minutes](BENGUELACC-OIH-Meeting-2022-04-28)
 * Agenda4: potential steps for connecting BCC with ODIS
 * Agenda5: schedule next meeting
 
