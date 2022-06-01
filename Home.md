@@ -6,6 +6,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 * [Indonesian NODC OIH Meeting 2022-05-31](IndonesianNODC-OIH-Meeting-2022-05-31)
 * [CIOOS-Atlantic OIH Meeting 2022-06-03](CIOOS-Atlantic-OIH-Meeting-2022-06-03)
+* [Oceanscape POGO OIH Meeting 2022-06-08](OceanscapePOGO-OIH-Meeting-2022-06-08)
 * [BENGUELACC OIH Meeting 2022-06-16](BENGUELACC-OIH-Meeting-2022-06-16)
 * [EMODnet OIH Meeting 2022-06-28](EMODnet-OIH-Meeting-2022-06-28)
 
