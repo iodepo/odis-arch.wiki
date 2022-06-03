@@ -14,6 +14,9 @@
 * Agenda1: introductions
 * Agenda2: background on ODIS
   * https://book.oceaninfohub.org/
+
+  ![odis-arch](https://user-images.githubusercontent.com/1611709/171856505-b6673f94-924b-4983-827f-18e011ca550b.png)
+
 * Agenda3: background on CIOOS-Atlantic
   * https://catalogue.cioosatlantic.ca/en/
 * Agenda4: potential steps for connecting CIOOS-Atlantic catalogue with ODIS
