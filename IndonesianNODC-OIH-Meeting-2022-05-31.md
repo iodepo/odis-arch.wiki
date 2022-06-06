@@ -19,7 +19,8 @@
 
 # Action Items
 
-  | Action Item                                                                                            | Assigned to   |        
+  | Action Item                                                                                            | Assigned to   |
+  | ------------------------------------------------------------------------------------------------------ |-------------- |        
   | continue to update layer metadata (keywords, description, etc                                          | BRIN team     |
   | send the table of layers to Jeff                                                                       | Marina        |
   | provide feedback on the table, to the BRIN team                                                        | Jeff          |
