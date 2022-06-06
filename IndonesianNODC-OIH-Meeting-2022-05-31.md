@@ -24,4 +24,11 @@
 
 # Log
 
-* Attendance: 
+* Attendance: Marina (BRIN), Yudi (BRIN), Pier Luigi (OIH), Doug (OIH), Jeff (OIH)
+* Discussion pre-meeting:
+  * Jeff: maybe we should hold a workshop there
+  * Marina: this would be great, as sharing data is difficult here
+  * Jeff: maybe at SE Asia workshop 
+  * Marina: yes, participants from NODCs from Indonesia, Thailand, etc. as well as OIH team members
+  * Jeff: the BRIN team could explain their architecture, and why they chose it (and problems hit)
+* Agenda2: next steps for connecting Ina-NODC GeoNode catalogue with ODIS
