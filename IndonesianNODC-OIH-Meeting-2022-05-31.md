@@ -48,3 +48,5 @@
   * PL: ODIS is a demonstration of what is possible.  ODIS members are very important
   * Marina: will share the 39 row table with Jeff
   * Jeff: ok, I will provide feedback on the table
+* Next meeting date
+  * 14 June @9pm Jakarta
