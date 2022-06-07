@@ -30,8 +30,22 @@
 
 # Log
 
-* Attendance: Shayla (CIOOS), JeffC (CIOOS), Scott (CIOOS), Jacob (CIOOS), Shen (CIOOS), Lucy (OIH), Pier Luigi (OIH), Doug (OIH), JeffM (OIH)
+* Attendance: Shayla (CIOOS), JeffC (CIOOS), Scott (CIOOS), Jacob (CIOOS), Shen (CIOOS), Lucy (OIH), Pier Luigi (OIH), Doug (OIH), JeffM (OIH), PieterP (OBIS)
 * Agenda2: background on ODIS
-  * lucy: is the project manager for OIH, explains structure & funding of OIH
-  * jeff: link to ODIS documentation: https://book.oceaninfohub.org/
-  * 
+  * Lucy: is the project manager for OIH, explains that one of the key goals of OIH is to improve global visibility to ocean data centres
+  * JeffM: link to ODIS documentation: https://book.oceaninfohub.org/
+  * Doug: describing the architecture, driven by schema.org methodology, and indexed into ODIS graph, that can then be queried
+  * PL: easy to connect to ODIS
+* Agenda3: background on CIOOS-Atlantic
+  * Shayla: catalogue also includes a custom ISO metadata profile
+  * JeffC: use GOOS' EOV specifications, for consistent mapping
+* Agenda4: potential steps for connecting CIOOS-Atlantic catalogue with ODIS
+  * JeffM: first review of CIOOS-Atlantic catalogue shows that most of the effort is completed already, to connect into ODIS
+  * Scott: curious to see how our ODIS harvest goes with our catalogue
+  * Doug: has a Jupyter Notebook that examines the CIOOS-Atlantic endpoint, and first review looks good
+  * Doug: next step would be the feed that into Gleaner to index
+  * Doug: what types of questions/queries do you see needed?
+  * Scott: this is a good active reason to modify & maintain endpoint, for our small team
+  * JeffC: we leverage ERDAP to meet climate/forecast 1.6 (EMODnet recommends), and use standard keywords
+  * Scott: check out https://explore.cioos.ca/
+  * PieterP: we/OBIS are standardizing our bio data around BODC NERC vocabularies for instruments and variables https://vocab.nerc.ac.uk/
