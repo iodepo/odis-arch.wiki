@@ -12,7 +12,6 @@
 # Meeting Agenda
 
 * Agenda1: potential steps for connecting CIOOS-Atlantic catalogue with ODIS
-  * how to handle possible national CIOOS or GOOS nodes
 * Agenda2: schedule next meeting
 
 # Action Items
