@@ -36,6 +36,7 @@
   * JeffM: link to ODIS documentation: https://book.oceaninfohub.org/
   * Doug: describing the architecture, driven by schema.org methodology, and indexed into ODIS graph, that can then be queried
   * PL: easy to connect to ODIS
+  * PL: we're also syncing with the GOOS OCG and ERDDAP teams to plug in ODIS support
 * Agenda3: background on CIOOS-Atlantic
   * Shayla: catalogue also includes a custom ISO metadata profile
   * JeffC: use GOOS' EOV specifications, for consistent mapping
@@ -45,6 +46,8 @@
   * Doug: has a Jupyter Notebook that examines the CIOOS-Atlantic endpoint, and first review looks good
   * Doug: next step would be the feed that into Gleaner to index
   * Doug: what types of questions/queries do you see needed?
+  * Doug: I'd be interested in seeing how you encode your instruments into your metadata, is there a link for that?
+  * Scott: Instrument information would be available in the XML but isn't viewable directly in CKAN 
   * Scott: this is a good active reason to modify & maintain endpoint, for our small team
   * JeffC: we leverage ERDAP to meet climate/forecast 1.6 (EMODnet recommends), and use standard keywords
   * Scott: check out https://explore.cioos.ca/
