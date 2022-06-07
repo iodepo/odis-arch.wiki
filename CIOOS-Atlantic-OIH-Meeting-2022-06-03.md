@@ -25,7 +25,8 @@
 
 # Action Items
 
-  | Action Item                                                 | Assigned to    |        
+  | Action Item                                                 | Assigned to    |   
+  | ----------------------------------------------------------- |--------------- |     
   | Continue to review the CIOOS endpoint & index to ODIS graph | Doug & JeffM   |
 
 # Log
