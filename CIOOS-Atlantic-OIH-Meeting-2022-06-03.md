@@ -58,3 +58,6 @@
   * JeffM: internal OIH ticket where we list the CIOOS-Atlantic sitemaps: 
     https://github.com/iodepo/odis-arch/issues/84
   * Jacob: I'm glad that sitemap.xml worked out
+* Agenda5: schedule next meeting
+  * likely plan on meeting between the 2 technical teams, bi-weekly
+  * next meeting: 17 June @10am Halifax
