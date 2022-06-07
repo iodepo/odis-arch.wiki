@@ -54,3 +54,4 @@
   * PieterP: we/OBIS are standardizing our bio data around BODC NERC vocabularies for instruments and variables https://vocab.nerc.ac.uk/
   * JeffM: internal OIH ticket where we list the CIOOS-Atlantic sitemaps: 
     https://github.com/iodepo/odis-arch/issues/84
+  * Jacob: I'm glad that sitemap.xml worked out
