@@ -38,7 +38,8 @@
   * PL: easy to connect to ODIS
   * PL: we're also syncing with the GOOS OCG and ERDDAP teams to plug in ODIS support
 * Agenda3: background on CIOOS-Atlantic
-  * Shayla: catalogue also includes a custom ISO metadata profile
+  * Shayla: is the director for CIOO-Atlantic
+   * Shayla: catalogue also includes a custom ISO metadata profile
   * JeffC: use GOOS' EOV specifications, for consistent mapping
 * Agenda4: potential steps for connecting CIOOS-Atlantic catalogue with ODIS
   * JeffM: first review of CIOOS-Atlantic catalogue shows that most of the effort is completed already, to connect into ODIS
