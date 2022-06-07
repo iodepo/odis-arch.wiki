@@ -30,5 +30,8 @@
 
 # Log
 
-* Attendance: 
-* 
+* Attendance: Shayla (CIOOS), JeffC (CIOOS), Scott (CIOOS), Jacob (CIOOS), Shen (CIOOS), Lucy (OIH), Pier Luigi (OIH), Doug (OIH), JeffM (OIH)
+* Agenda2: background on ODIS
+  * lucy: is the project manager for OIH, explains structure & funding of OIH
+  * jeff: link to ODIS documentation: https://book.oceaninfohub.org/
+  * 
