@@ -48,7 +48,7 @@
   * Doug: what types of questions/queries do you see needed?
   * Doug: I'd be interested in seeing how you encode your instruments into your metadata, is there a link for that?
   * Scott: Instrument information would be available in the XML but isn't viewable directly in CKAN 
-  * Scott: this is a good active reason to modify & maintain endpoint, for our small team
+  * Scott: this (connecting as a node into ODIS) is a good active reason to modify & maintain our endpoint, for our team
   * JeffC: we leverage ERDAP to meet climate/forecast 1.6 (EMODnet recommends), and use standard keywords
   * Scott: check out https://explore.cioos.ca/
   * PieterP: we/OBIS are standardizing our bio data around BODC NERC vocabularies for instruments and variables https://vocab.nerc.ac.uk/
