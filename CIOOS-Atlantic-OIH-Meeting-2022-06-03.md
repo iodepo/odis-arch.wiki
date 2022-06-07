@@ -52,6 +52,7 @@
   * JeffC: we leverage ERDAP to meet climate/forecast 1.6 (EMODnet recommends), and use standard keywords
   * Scott: check out https://explore.cioos.ca/
   * PieterP: we/OBIS are standardizing our bio data around BODC NERC vocabularies for instruments and variables https://vocab.nerc.ac.uk/
+    *  JeffC: that is good to hear re: BODC we are aiming for that as well
   * JeffM: internal OIH ticket where we list the CIOOS-Atlantic sitemaps: 
     https://github.com/iodepo/odis-arch/issues/84
   * Jacob: I'm glad that sitemap.xml worked out
