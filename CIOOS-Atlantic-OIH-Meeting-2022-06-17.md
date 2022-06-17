@@ -13,6 +13,7 @@
 
 * Agenda1: review minutes from [last meeting](CIOOS-Atlantic-OIH-Meeting-2022-06-03)
 * Agenda2: next steps for connecting CIOOS-Atlantic catalogue with ODIS
+  * ticket: https://github.com/iodepo/odis-arch/issues/84
 * Agenda3: schedule next meeting
 
 # Action Items
