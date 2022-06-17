@@ -11,7 +11,7 @@
 
 # Meeting Agenda
 
-* Agenda1: potential steps for connecting CIOOS-Atlantic catalogue with ODIS
+* Agenda1: next steps for connecting CIOOS-Atlantic catalogue with ODIS
 * Agenda2: schedule next meeting
 
 # Action Items
