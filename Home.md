@@ -5,7 +5,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 ## Upcoming OIH Partner Meetings
 
 * [BENGUELACC OIH Meeting 2022-06-21](BENGUELACC-OIH-Meeting-2022-06-21)
-* [Oceanscape POGO OIH Meeting 2022-06-08](OceanscapePOGO-OIH-Meeting-2022-06-22)
+* [Oceanscape POGO OIH Meeting 2022-06-22](OceanscapePOGO-OIH-Meeting-2022-06-22)
 * [Indonesian NODC OIH Meeting 2022-06-28](IndonesianNODC-OIH-Meeting-2022-06-28)
 * [EMODnet OIH Meeting 2022-06-28](EMODnet-OIH-Meeting-2022-06-28)
 
