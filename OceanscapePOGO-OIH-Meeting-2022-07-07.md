@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-07-07 @ [15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=07&hour=15&min=0&sec=0&msg=OIH+Oceanscape+Meeting)
+* 2022-07-07 @ [14:30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=07&hour=14&min=30&sec=0&msg=OIH+Oceanscape+Meeting)
 * 60 minutes in length
 
 # Meeting Location
