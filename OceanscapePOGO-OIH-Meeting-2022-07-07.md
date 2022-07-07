@@ -1,0 +1,27 @@
+# Meeting time
+* 2022-07-07 @ [15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=07&hour=15&min=0&sec=0&msg=OIH+Oceanscape+Meeting)
+* 60 minutes in length
+
+# Meeting Location
+
+* Jitsi meeting (audio or optional video)
+  * connect directly in your browser by clicking here (no installation required) : https://meet.jit.si/OceanInfoHub
+  * or use the "Jitsi Meet" app on Android or iOS
+    * room name: OceanInfoHub
+
+# Meeting Agenda
+
+* Agenda1: brief introductions
+* Agenda2: potential steps for connecting Oceanscape with ODIS
+  * associated GitHub ticket for sitemap review: https://github.com/iodepo/odis-arch/issues/82
+* Agenda3: schedule next meeting
+
+# Action Items
+
+  | Action Item                                        | Assigned to    |        
+  | -------------------------------------------------- |--------------- |
+
+
+# Log
+
+* Attendance: 
