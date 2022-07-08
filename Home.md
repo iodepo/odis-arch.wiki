@@ -4,6 +4,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 ## Upcoming OIH Partner Meetings
 
+* [CIOOS-Atlantic OIH Meeting 2022-07-08](CIOOS-Atlantic-OIH-Meeting-2022-07-08)
 * [Oceanscape POGO OIH Meeting 2022-07-07](OceanscapePOGO-OIH-Meeting-2022-07-07)
 
 ## Past OIH Partner Meetings
