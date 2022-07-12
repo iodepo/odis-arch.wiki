@@ -13,6 +13,7 @@
 
 * Agenda1: review minutes from [last meeting](IndonesianNODC-OIH-Meeting-2022-05-31)
 * Agenda2: next steps for connecting Ina-NODC GeoNode catalogue with ODIS
+  * review layer status
   * review status of JSON-LD and sitemap
 * Agenda3: actions for next meeting
 * Agenda4: schedule next meeting
