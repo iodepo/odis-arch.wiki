@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-07-15 @ [15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=15&hour=15&min=0&sec=0&msg=OIH+LAC+Region+Technical+Meeting)
+* 2022-07-15 @ [14:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=15&hour=14&min=0&sec=0&msg=OIH+LAC+Region+Technical+Meeting)
 * 60 minutes in length
 
 # Meeting Location
