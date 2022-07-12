@@ -4,6 +4,8 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 ## Upcoming OIH Partner Meetings
 
+
+* [LAC Region OIH Meeting 2022-07-15](LACRegion-OIH-Meeting-2022-07-15)
 * [Indonesian NODC OIH Meeting 2022-07-26](IndonesianNODC-OIH-Meeting-2022-07-26)
 * [EMODnet OIH Meeting 2022-07-26](EMODnet-OIH-Meeting-2022-07-26)
 
