@@ -4,11 +4,12 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 ## Upcoming OIH Partner Meetings
 
-* [CIOOS-Atlantic OIH Meeting 2022-07-08](CIOOS-Atlantic-OIH-Meeting-2022-07-08)
-* [Oceanscape POGO OIH Meeting 2022-07-07](OceanscapePOGO-OIH-Meeting-2022-07-07)
+* [Indonesian NODC OIH Meeting 2022-07-12](IndonesianNODC-OIH-Meeting-2022-07-12)
 
 ## Past OIH Partner Meetings
 
+* [CIOOS-Atlantic OIH Meeting 2022-07-08](CIOOS-Atlantic-OIH-Meeting-2022-07-08)
+* [Oceanscape POGO OIH Meeting 2022-07-07](OceanscapePOGO-OIH-Meeting-2022-07-07)
 * [EMODnet OIH Meeting 2022-06-28](EMODnet-OIH-Meeting-2022-06-28)
 * [Indonesian NODC OIH Meeting 2022-06-28](IndonesianNODC-OIH-Meeting-2022-06-28)
 * [Oceanscape POGO OIH Meeting 2022-06-22](OceanscapePOGO-OIH-Meeting-2022-06-22)
