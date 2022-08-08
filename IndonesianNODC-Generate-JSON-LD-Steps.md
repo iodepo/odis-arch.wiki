@@ -24,3 +24,8 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
       15 were invalid records
     ************************
   ```
+- verify that the folder `data-ina-nodc` contains several `.json` files
+
+## Step 2: Validate the generated JSON-LD
+
+- use the [schema.org validator](https://validator.schema.org/) and paste the contents of one of the generated `.json` files into the validator (click on 'Code Snippet` and paste there)
