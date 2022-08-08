@@ -36,3 +36,9 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 - make sure that your sitemap (https://geonode.nodc.id/sitemap.xml) points to each of those `.json` files
   - see Google's sitemap [guidelines](https://developers.google.com/search/docs/advanced/sitemaps/build-sitemap)
   - optionally use the `generate-sitemap.php` [script](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/generate_sitemap.php)
+
+## Step 4: Make sure that the INA-NODC catalogue is in ODISCat
+- https://catalogue.odis.org
+- if there is no entry yet, login and click "Add"
+- in the `Basic Description` section, paste the url to your sitemap in the field named `Startpoint URL for ODIS-Arch`
+- 
