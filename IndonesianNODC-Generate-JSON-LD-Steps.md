@@ -41,4 +41,3 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 - https://catalogue.odis.org
 - if there is no entry yet, login and click "Add"
 - in the `Basic Description` section, paste the url to your sitemap in the field named `Startpoint URL for ODIS-Arch`
-- 
