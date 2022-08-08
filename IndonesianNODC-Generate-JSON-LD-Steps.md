@@ -29,3 +29,10 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 ## Step 2: Validate the generated JSON-LD
 
 - use the [schema.org validator](https://validator.schema.org/) and paste the contents of one of the generated `.json` files into the validator (click on 'Code Snippet` and paste there)
+
+## Step 3: Generate a sitemap.xml file that points to each JSON-LD file
+
+- possibly place the data folder (containing the `.json` files) at the root of https://geonode.nodc.id
+- make sure that your sitemap (https://geonode.nodc.id/sitemap.xml) points to each of those `.json` files
+  - see Google's sitemap [guidelines](https://developers.google.com/search/docs/advanced/sitemaps/build-sitemap)
+  - optionally use the `generate-sitemap.php` [script](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/generate_sitemap.php)
