@@ -4,8 +4,8 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 
 ## Requirements
 
-- Python 3.x (3.9.12 is recommended)
-  - install [Python](https://www.python.org/downloads/)
+- Python 3.x
+  - install [Python](https://www.python.org/downloads/) (3.9.12 is recommended)
 - pip
   - [install pip](https://pip.pypa.io/en/stable/installation/#get-pip-py)
 - install necessary Python modules
