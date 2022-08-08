@@ -40,4 +40,4 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 ## Step 4: Make sure that the INA-NODC catalogue is in ODISCat
 - https://catalogue.odis.org
 - if there is no entry yet, login and click "Add"
-- in the `Basic Description` section, paste the url to your sitemap in the field named `Startpoint URL for ODIS-Arch`
+- in the `Basic Description` section, paste the url to your sitemap in the field named `Startpoint URL for ODIS-Arch`, and for `Type of the ODIS-Arch URL` select `Sitemap`
