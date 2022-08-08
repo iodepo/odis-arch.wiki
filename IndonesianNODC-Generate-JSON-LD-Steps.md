@@ -10,3 +10,7 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
   - [install pip](https://pip.pypa.io/en/stable/installation/#get-pip-py)
 - install necessary Python modules
   - `python -m pip install json, pyld, owslib, ssl, pandas, kglab, logging`
+
+## Step 1: Generate the JSON-LD for each layer
+
+- use Python script named `ina-nodc-harvest.py` from [here](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py)
