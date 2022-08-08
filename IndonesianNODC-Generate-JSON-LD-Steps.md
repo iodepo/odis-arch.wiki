@@ -14,3 +14,13 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 ## Step 1: Generate the JSON-LD for each layer
 
 - use Python script named `ina-nodc-harvest.py` from [here](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py)
+- make sure you create a new folder named `data-ina-nodc` in the same directory as where you have the script
+- execute the script: `python ina-nodc-harvest.py`
+- when complete, you should see a message such as:
+  ```
+    ************************
+    Parsed 48 records
+      33 exported to JSON-LD
+      15 were invalid records
+    ************************
+  ```
