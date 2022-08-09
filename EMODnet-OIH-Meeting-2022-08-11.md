@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-08-11 @ [14:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=11&hour=14&min=0&sec=0&msg=OIH+EMODnet+Meeting)
+* 2022-08-11 @ [13:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=11&hour=13&min=0&sec=0&msg=OIH+EMODnet+Meeting)
 * 60 minutes in length
 
 # Meeting Location
