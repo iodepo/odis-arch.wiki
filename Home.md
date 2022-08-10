@@ -5,6 +5,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 ## Upcoming OIH Partner Meetings
 
 * [EMODnet OIH Meeting 2022-08-11](EMODnet-OIH-Meeting-2022-08-11)
+* [ProtectedSeas OIH Meeting 2022-08-11](ProtectedSeas-OIH-Meeting-2022-08-11)
 
 ## Past OIH Partner Meetings
 
