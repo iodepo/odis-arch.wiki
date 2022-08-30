@@ -11,7 +11,7 @@
 
 # Meeting Agenda
 
-* Agenda1: Recap OIH
+* Agenda1: Recap OIH & ODIS
 * Agenda2: Recap WIOSymphony
 * Agenda3: next steps for connecting WIOSymphony with ODIS
 * Agenda4: schedule next meeting
