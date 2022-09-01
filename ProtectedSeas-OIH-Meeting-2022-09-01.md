@@ -12,6 +12,7 @@
 # Meeting Agenda
 
 * Agenda1: next steps for connecting ProtectedSeas catalogue with ODIS
+  * ticket: https://github.com/iodepo/odis-arch/issues/101
 * Agenda2: schedule next meeting
 
 # Action Items
