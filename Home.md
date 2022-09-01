@@ -4,6 +4,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 ## Upcoming OIH Partner Meetings
 
+* [ProtectedSeas OIH Meeting 2022-09-01](ProtectedSeas-OIH-Meeting-2022-09-01)
 * [WIO Symphony OIH Meeting 2022-09-06](WIOSymphony-OIH-Meeting-2022-09-06)
 
 ## Past OIH Partner Meetings
