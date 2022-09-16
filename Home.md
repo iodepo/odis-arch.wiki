@@ -8,6 +8,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 * [WIO Symphony OIH Meeting 2022-09-12](WIOSymphony-OIH-Meeting-2022-09-12)
 * [Indonesian NODC OIH Meeting 2022-09-13](IndonesianNODC-OIH-Meeting-2022-09-13)
 * [Oceanscape POGO OIH Meeting 2022-09-15](OceanscapePOGO-OIH-Meeting-2022-09-15)
+* [CIOOS-Atlantic OIH Meeting 2022-09-016](CIOOS-Atlantic-OIH-Meeting-2022-09-16)
 
 ## Past OIH Partner Meetings
 
