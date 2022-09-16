@@ -11,11 +11,22 @@
 
 # Meeting Agenda
 
-* Agenda1: how to connect the 3 regional CIOOS partners with ODIS
-  * related ticket: https://github.com/iodepo/odis-arch/issues/84
-* Agenda2: setup an ODISCat entry
-  * https://catalogue.odis.org/search
-* Agenda3: schedule next meeting
+* Brief introduction
+* Quick ODIS and Ocean InfoHub (OIH) background
+  * Ocean InfoHub https://oceaninfohub.org/
+* Recap of discussion from the last [CIOOS Solution Architecture meeting](https://docs.google.com/document/d/1j7YMHSsPmcmY3KHqP5M4IR4CWtcB4oVXA6Ak_AZcPCM/edit)
+* How to connect the 3 regional CIOOS partners with ODIS
+  * Should it be CIOOS-national catalogue only? Etc.
+* How to handle "shared records"
+  * Meaning: the case of a record for the same dataset in multiple catalogues, then all shared to ODIS
+* Steps for CIOOS to join the ODIS Catalogue
+  * https://catalogue.odis.org/
+  * Presumably CIOOS national makes the most sense to register?  Or do we have all 3 partners register their catalogues
+* OIH Metadata schema
+  * JSON-LD
+  * Thematic profiles
+  * https://book.oceaninfohub.org/thematics/README.html
+* Next steps (schedule next meeting)
 
 # Action Items
 
