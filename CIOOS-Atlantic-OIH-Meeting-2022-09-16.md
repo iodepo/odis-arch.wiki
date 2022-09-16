@@ -17,11 +17,11 @@
 * Recap of discussion from the last [CIOOS Solution Architecture meeting](https://docs.google.com/document/d/1j7YMHSsPmcmY3KHqP5M4IR4CWtcB4oVXA6Ak_AZcPCM/edit)
 * How to connect the 3 regional CIOOS partners with ODIS
   * Should it be CIOOS-national catalogue only? Etc.
-* How to handle "duplicate records"
-  * Meaning: the case of a record for the same dataset in multiple catalogues, then all shared to ODIS
 * Steps for CIOOS to join the ODIS Catalogue
   * https://catalogue.odis.org/
   * Presumably CIOOS national makes the most sense to register?  Or do we have all 3 partners register their catalogues
+* How to handle "duplicate records"
+  * Meaning: the case of a record for the same dataset in multiple catalogues, then all shared to ODIS
 * OIH Metadata schema
   * JSON-LD
   * Thematic profiles
