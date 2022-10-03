@@ -1,0 +1,27 @@
+# Meeting time
+* 2022-10-12 @ [02:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=12&hour=2&min=0&sec=0&msg=OIH+IndonesianNODC+Meeting)
+* 60 minutes in length
+
+# Meeting Location
+
+* Jitsi meeting (audio or optional video)
+  * connect directly in your browser: https://meet.jit.si/OceanInfoHub
+  * or use the "Jitsi Meet" app on Android or iOS
+    * room name: OceanInfoHub
+
+# Meeting Agenda
+
+* Agenda1: introductions
+* Agenda2: next steps for connecting Ina-NODC GeoNode catalogue with ODIS
+* Agenda3: actions for next meeting
+* Agenda4: schedule next meeting
+
+# Action Items
+
+  | Action Item                                                                                            | Assigned to   |        
+  | ------------------------------------------------------------------------------------------------------ |-------------- |
+
+
+# Log
+
+* Attendance: 
