@@ -4,14 +4,15 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 ## Upcoming OIH Partner Meetings
 
-* [ProtectedSeas OIH Meeting 2022-09-01](ProtectedSeas-OIH-Meeting-2022-09-01)
-* [WIO Symphony OIH Meeting 2022-09-12](WIOSymphony-OIH-Meeting-2022-09-12)
-* [Indonesian NODC OIH Meeting 2022-09-13](IndonesianNODC-OIH-Meeting-2022-09-13)
-* [Oceanscape POGO OIH Meeting 2022-09-15](OceanscapePOGO-OIH-Meeting-2022-09-15)
-* [CIOOS-Atlantic OIH Meeting 2022-09-16](CIOOS-Atlantic-OIH-Meeting-2022-09-16)
+* [Indonesian NODC OIH Meeting 2022-10-12](IndonesianNODC-OIH-Meeting-2022-10-12)
 
 ## Past OIH Partner Meetings
 
+* [CIOOS-Atlantic OIH Meeting 2022-09-16](CIOOS-Atlantic-OIH-Meeting-2022-09-16)
+* [Oceanscape POGO OIH Meeting 2022-09-15](OceanscapePOGO-OIH-Meeting-2022-09-15)
+* [Indonesian NODC OIH Meeting 2022-09-13](IndonesianNODC-OIH-Meeting-2022-09-13)
+* [WIO Symphony OIH Meeting 2022-09-12](WIOSymphony-OIH-Meeting-2022-09-12)
+* [ProtectedSeas OIH Meeting 2022-09-01](ProtectedSeas-OIH-Meeting-2022-09-01)
 * [EMODnet OIH Meeting 2022-08-11](EMODnet-OIH-Meeting-2022-08-11)
 * [ProtectedSeas OIH Meeting 2022-08-11](ProtectedSeas-OIH-Meeting-2022-08-11)
 * [Indonesian NODC OIH Meeting 2022-08-09](IndonesianNODC-OIH-Meeting-2022-08-09)
