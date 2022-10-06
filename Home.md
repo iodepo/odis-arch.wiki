@@ -4,6 +4,7 @@ This wiki will allow users to record pages such as meetings, status reports, etc
 
 ## Upcoming OIH Partner Meetings
 
+* [World Ocean Database OIH Meeting 2022-10-06](World-Ocean-Database-OIH-Meeting-2022-10-06)
 * [Indonesian NODC OIH Meeting 2022-10-12](IndonesianNODC-OIH-Meeting-2022-10-12)
 
 ## Past OIH Partner Meetings
