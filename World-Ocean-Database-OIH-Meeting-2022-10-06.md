@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-10-06 @ [12:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=06&hour=14&min=0&sec=0&msg=OIH+WOD+Meeting)
+* 2022-10-06 @ [13:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=06&hour=13&min=0&sec=0&msg=OIH+WOD+Meeting)
 * 30 minutes in length
 
 # Meeting Location
