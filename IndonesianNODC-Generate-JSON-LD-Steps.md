@@ -13,7 +13,7 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 
 ## Step 1: Generate the JSON-LD for each layer
 
-- use Python script named [ina-nodc-harvest.py](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py)
+- use Python script named [ina-nodc-harvest.py](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py) (make sure to use the one in the `schema-dev-jm` branch)
   - git clone https://github.com/iodepo/odis-arch.git odis-arch-git
   - cd odis-arch-git
   - git checkout **schema-dev-jm**
