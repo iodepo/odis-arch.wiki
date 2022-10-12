@@ -16,7 +16,7 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
 - use Python script named [ina-nodc-harvest.py](https://github.com/iodepo/odis-arch/blob/schema-dev-jm/code/notebooks/Exploration/ina-nodc-harvest.py)
   - git clone https://github.com/iodepo/odis-arch.git odis-arch-git
   - cd odis-arch-git
-  - git checkout schema-dev-jm
+  - git checkout **schema-dev-jm**
   - cd code/notebooks/Exploration
 - make sure you create a new folder named `data-ina-nodc` in the same directory as where you have the script
 - execute the script: `python ina-nodc-harvest.py`
