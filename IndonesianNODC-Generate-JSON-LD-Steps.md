@@ -19,6 +19,7 @@ The following steps should be executed by the INA-NODC (BRIN) team.  GeoNode cur
   - git checkout **schema-dev-jm**
   - cd code/notebooks/Exploration
 - make sure you create a new folder named `data-ina-nodc` in the same directory as where you have the script
+- change the path for `ID_URL_BASE` (line #32 in script) to "https://geonode.nodc.id"
 - execute the script: `python ina-nodc-harvest.py`
 - when complete, you should see a message such as:
   ```
