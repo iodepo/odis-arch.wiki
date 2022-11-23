@@ -11,7 +11,7 @@
 
 # Meeting Agenda
 
-* Agenda1: 
+* Agenda1: continue time series pattern dev : https://github.com/iodepo/odis-arch/issues/125
 
 # Action Items
 
